@@ -9,7 +9,7 @@ To set up the workspace is a fairly easy process:
   * See GitHub or Google for various Git tutorials. In short you'd clone with ``git clone https://github.com/MovingBlocks/DestinationSol.git`` into a local workspace directory
 * Run ``gradlew`` once in the root of the chosen directory via command prompt / terminal
 
-.. note::
+## Note
 
   In OSX or Linux, the command is ``./gradlew`` instand of ``gradlew``
 
@@ -20,7 +20,7 @@ Requirements
 
 Okay, you might want a little more than that. The only mandatory requirement is a Java 8 SDK which you either download from `Oracle <http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html>`_ or get via `OpenJDK <http://openjdk.java.net>`_.
 
-.. note::
+## Note
 
   Using OpenJDK has a slightly higher risk for encountering :ref:`Common Issues <common_issues>` - for instance the `Launcher <https://github.com/MovingBlocks/TerasologyLauncher>`_ requires JavaFX which isn't always bundled with OpenJDK.
 
@@ -36,11 +36,9 @@ As long as you have the code and Java 8 you can run the game from source simply 
 
 Any problem encountered at this point is usually from Java not being configured right, such as having an older version as your default Java. See :ref:`Common Issues <common_issues>` for more.
 
-.. note::
+## Note
 
   Ask in the `Destination Sol Forum <http://forum.terasology.org/forum/destination-sol.57/>`_ if issues remain, or come join us on ``#terasology`` on Freenode IRC. See :ref:`Using IRC <using_irc>` and please be patient :-) IRC isn't necessarily instant communication and it may take a while to get a reply.
-
-.. _ide_intellij:
 
 IntelliJ
 --------
@@ -53,11 +51,12 @@ To prepare project files for IntelliJ simply run ``gradlew idea`` which as any `
 
 Open the resulting ``DestinationSol.ipr`` as an existing project in IntelliJ
 
-.. warning ::
+## Warning
 
   Do **not** create a new project or attempt to import the project via Gradle. It is possible to get that working but it may miss customizations and cause confusion.
 
-.. warning ::
+## Warning
+
   After openning ``DestinationSol.ipr``, IntelliJ will show: **Unlinked Gradle project?** **Don't** click on **Import Gradle project**
 
 
@@ -71,6 +70,6 @@ Git
 Git will be enabled as source control, however going deeper into the details of using Git is outside the scope of this wiki. Please `see the excellent resources on GitHub for more <https://help.github.com/articles/good-resources-for-learning-git-and-github>`_ like their `bootcamp <https://help.github.com/categories/bootcamp>`_ series.
 
 
-.. seealso::
+## See Also
 
   * :ref:`Contributing <contributing>` - understand how to work on the GitHub (fork code repositories on GitHub,interact with several at once, etc).
