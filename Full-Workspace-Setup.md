@@ -31,7 +31,7 @@ Most our automation and project setup happens through [Gradle](http://gradle.org
 Run game from source
 --------------------
 
-As long as you have the code and Java 8 you can run the game from source simply with `gradlew game`
+As long as you have the code and Java 8 you can run the game from source simply with `gradlew run`
 
 Any problem encountered at this point is usually from Java not being configured right, such as having an older version as your default Java.
 
