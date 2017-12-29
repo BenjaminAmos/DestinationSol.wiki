@@ -31,7 +31,7 @@ Here is what the folder structure for `federal` looks like:
     --- items
     --- ships
 ```
-Once you created your module, you can enable it in-game by going to the ModuleManager class, and adding your module to the list `requiredModules`.
+Once you created your module, you can enable it in-game by going to the ModuleManager class, and adding it to the list `requiredModules`.
 
 ## Type of content that can be added
 This section covers the type of content that can be added to the game, and what files are required for each type of content.
