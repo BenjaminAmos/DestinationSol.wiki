@@ -34,7 +34,9 @@ Now, you should have a basic idea of how JSON file should look. To sum all these
   "possibleCaptainNames": [
     "Jack",
     "John",
-    "Steve"
+    "Steve",
+    "Kirk",
+    "Picard"
   ],
   "drone": {
     "type": "repair",
