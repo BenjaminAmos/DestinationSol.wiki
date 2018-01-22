@@ -41,4 +41,32 @@ An **example** of the config from the caution module:
 ```
 
 ## Clips
-TODO
+
+A clip is an ammo used by a gun. Each clip is associated with a projectile that it stores.
+Clips are stored in the _/items/clips/_ directory.
+
+**A clip consists of 2 parts**:
+* A configuration file
+* An icon that is displayed in stats when the clip is in use.
+
+The **properties** of a clip must be defined in the configuration file in its own directory. These include:
+* The projectile that the clip stores - _projectile_
+* The capacity of the clip - _size_
+* Price - _price_
+* Name of the icon for the clip - _iconName_
+* Name displayed in-game - _displayName_
+* Plural word for projectiles - _plural_
+
+An **example** of the config from the caution module:
+
+```json
+{
+    "projectile": "rbc",
+    "size": 30,
+    "price": 20,
+    "iconName": "rbcClip",
+    "displayName": "Red Blood Cell",
+    "plural": "cells"
+}
+
+```
