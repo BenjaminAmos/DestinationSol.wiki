@@ -42,7 +42,7 @@ An **example** of the config from the caution module:
 
 ## Clips
 
-A clip is an ammo used by a gun. Each clip is associated with a projectile that it stores.
+A clip is the ammo used by a gun. Each clip is associated with a projectile that it stores.
 Clips are stored in the _/items/clips/_ directory.
 
 **A clip consists of 2 parts**:
