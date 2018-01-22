@@ -37,19 +37,7 @@ Once you created your module, you can enable it in-game by going to the ModuleMa
 This section covers the type of content that can be added to the game, and what files are required for each type of content.
 
 ### Ships
-Every ship lives under the `/moduleName/assets/ships` directory, in it's own subfolder. To define a ship, you need to provide 3 files - a configuration file (`shipName.json`), a ship icon (`shipNameIcon.png`) and a texture (`shipName.png`). As things stand, the texture is a power-of-two (128x128, 256x256 or 512x512, depending on the size of ship) colored sprite with transparency, whereas the ship icon is a scaled down (32x32) black-and-white version of the texture.
-The configuration is a json file, consisting of the following attributes:
-- size: A float representing the scale of the ship sprite in-game.
-- maxLife: An integer representing the maximum hp of the ship.
-- type: A string representing the class of the ship. All ships will have the "std" type, whereas the Capital ships will have the "big" type.
-- price: An integer representing how expensive the costs ship in-game.
-- ability: TODO
-- e1Pos: TODO
-- e2Pos: TODO
-- displayName: A string representing the user-friendly name of the ship.
-- engine: A fully qualified (for instance, `core:implerialEngine`) engine name.
-- gunSlots: TODO
-- rigidBody: The collision hull of the ship. Can be exported via Box2D-Editor.
+Ships have their own creation guide, [here](https://github.com/MovingBlocks/DestinationSol/wiki/Creating-a-Ship).
 
 ### Items
 Every item lives under the `/moduleName/assets/items` directory, in it's own subfolder. Depending on the type of item, you need to provide a configuration file (`itemName.json`), an item icon (`itemNameIcon.png`), a texture (`itemName.png`), or some combination of these. As things stand, the texture is a power-of-two (for instance, 64x16) colored sprite with transparency, whereas the item icon is a scaled down (32x32) black-and-white version of the texture.
