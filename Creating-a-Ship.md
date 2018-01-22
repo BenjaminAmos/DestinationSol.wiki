@@ -1,7 +1,7 @@
 # Ships
 Every ship lives under the `/moduleName/assets/ships` directory, in it's own subfolder. To define a ship, you need to provide 3 files - a configuration file (`shipName.json`), a ship icon (`shipNameIcon.png`) and a texture (`shipName.png`). As things stand, the texture is a power-of-two (128x128, 256x256 or 512x512, depending on the size of ship) colored sprite with transparency, whereas the ship icon is a scaled down (32x32) black-and-white version of the texture.
 
-[Here](https://pastebin.com/GBxRFga2) is the JSON file for Imperial Tiny, we'll be using it as an example.
+[Here](https://github.com/MovingBlocks/DestinationSol/blob/develop/modules/core/assets/ships/imperialTiny/imperialTiny.json) is the JSON file for Imperial Tiny, we'll be using it as an example.
 
 The configuration is a JSON file, consisting of the following attributes:
 - size: A float representing the scale of the ship sprite in-game.
