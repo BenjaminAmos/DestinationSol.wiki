@@ -27,7 +27,7 @@ An **example** of the config from the caution module:
         "dmg": 3,
         "dmgType": "energy",
         "spdLen": 6,
-        "tex": "rbc",
+        "tex": "caution:rbc",
         "texSz": 0.15,
         "collisionEffect": {
             "effectFile": "core:explFire",
