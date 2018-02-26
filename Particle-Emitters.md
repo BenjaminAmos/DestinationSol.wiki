@@ -48,6 +48,4 @@ Currently there are four particle emitter triggers built into the game:
 - `collision`: Particles are emitted whilst the ship is colliding with an object.
 - `shoot`: Particles are emitted whilst the ship is firing its weapon.
 
-If you want to use a trigger that has not been implemented, you simply need to call one of the following methods within your logic:
-- `game.getPartMan().toggleAllHullEmittersOfType(hull, "yourTrigger", true/false);` to turn the emitter on or off.
-- `game.getPartMan().fireAllHullEmittersOfType(hull, "yourTrigger");` to fire the emitter briefly.
+If you want to use a trigger that has not been implemented, you simply need to call `game.getPartMan().updateAllHullEmittersOfType(hull, "yourTrigger", true/false);` each frame within your `update()` method.
