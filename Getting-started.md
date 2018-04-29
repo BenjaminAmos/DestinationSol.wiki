@@ -1,7 +1,7 @@
 # Introduction
 During your work on adding new content to DestinationSol, you might encounter few common issues. On this page, we would like to try to provide you with some resources you might find helpful in resolving those issues.
 # JSON
-If you are planning on adding new ships/weapons/factions into DestinationSol, most of the time,, you will be dealing with JSON. If you have never worked with JSON/you don't know what JSON is, we HIGLY suggest you to look through the [JSON Tutorial](https://github.com/MovingBlocks/DestinationSol/wiki/JSON-tutorial) before continuing to explore this wiki. If you have, however, worked with JSON before, you might consider looking through the following links to freshen your skills a bit if you feel the need.
+If you are planning on adding new ships/weapons/factions into DestinationSol, most of the time, you will be dealing with JSON. If you have never worked with JSON/you don't know what JSON is, we HIGLY suggest you to look through the [JSON Tutorial](https://github.com/MovingBlocks/DestinationSol/wiki/JSON-tutorial) before continuing to explore this wiki. If you have, however, worked with JSON before, you might consider looking through the following links to freshen your skills a bit if you feel the need.
 
 [JSON resource 1](https://www.tutorialspoint.com/json/json_syntax.htm)  
 [JSON resource 2](https://www.tutorialspoint.com/json/json_data_types.htm)  
@@ -17,6 +17,7 @@ If you are planning on adding new content to DestSol, you will most probably nee
 
 Ideal, of course, would be to create your own graphics and release it for the use in this game under appropriate license :)  
 If you are planning on going this way, for the drawing, please use only software you are licensed to use, e.g. free software or software you own copy of for commercial use. If you are looking for free raster graphics editors, take a look at these: 
+ * [Aseprite](https://github.com/aseprite/aseprite) (Free when compiled from source, or for 15$ on [steam](https://store.steampowered.com/app/431730/Aseprite/))
  * [GIMP](https://www.gimp.org/)
  * [Paint.NET](https://www.getpaint.net/)
  * [Krita](https://krita.org/en/)
