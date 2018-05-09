@@ -11,6 +11,7 @@ The following attributes should be defined in a new object within your ships `sh
   - `"size"` Number. The size of the particles to be emitted. Example `"size": 0.07`
   - `"tex"`String. A fully qualified texture name. Example: `"tex": "core:fire"`
   - `"tint"` String. An HSB colour to specify the tint of the light source. Example `"tint": "hsb 140 20 65"`
+- `workSounds`: *Optional* Array sounds. The sounds to be played when the particle emitter is fired. Example: `[ core:medEngineWork0" ]`
 
 These attributes build to create an array of objects like as follows, which defines two particle emitters:
 ```
@@ -24,7 +25,14 @@ These attributes build to create an array of objects like as follows, which defi
             "size": 0.07,
             "tex": "core:fire",
             "tint": "hsb 140 20 65"
-        }
+        },
+        "workSounds": [
+            "core:medEngineWork0",
+            "core:medEngineWork1",
+            "core:medEngineWork2",
+            "core:medEngineWork3",
+            "core:medEngineWork4"
+        ]
     },
     {
         "position": "0.11 0.57",
@@ -35,7 +43,14 @@ These attributes build to create an array of objects like as follows, which defi
             "size": 0.07,
             "tex": "core:fire",
             "tint": "hsb 140 20 65"
-        }
+        },
+        "workSounds": [
+            "core:medEngineWork0",
+            "core:medEngineWork1",
+            "core:medEngineWork2",
+            "core:medEngineWork3",
+            "core:medEngineWork4"
+        ]
     }
 ]
 
