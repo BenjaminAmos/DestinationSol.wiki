@@ -13,7 +13,7 @@ To set up the workspace is a fairly easy process:
 
   In OSX or Linux, the command is `./gradlew` instead of `gradlew`
 
-That's it, really! You now should have a functioning game workspace.
+That's it, really! You should now have a fully-functioning game workspace.
 
 Requirements
 ------------
