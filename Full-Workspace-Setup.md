@@ -11,7 +11,7 @@ To set up the workspace is a fairly easy process:
 
 ## Note
 
-  In OSX or Linux, the command is `./gradlew` instand of `gradlew`
+  In OSX or Linux, the command is `./gradlew` instead of `gradlew`
 
 That's it, really! You now should have a functioning game workspace.
 
