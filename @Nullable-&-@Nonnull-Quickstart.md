@@ -3,4 +3,4 @@
 @Nullable: States that the thing is is attached to may be null
 @Nonnull: State the thing will never be null
 
-**PLEASE DON'T USE THESE EXTENSIVELY.** Currently, this project aims to reduce amount of these as much as possible, by proper null policies.
+**PLEASE DON'T USE THESE.** Currently, this project aims to reduce amount of these as much as possible, by proper null policies.
