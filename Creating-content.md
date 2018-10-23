@@ -40,9 +40,29 @@ This section covers the type of content that can be added to the game, and what 
 Ships have their own creation guide, [here](https://github.com/MovingBlocks/DestinationSol/wiki/Creating-a-Ship).
 
 ### Items
-Every item lives under the `/moduleName/assets/items` directory, in it's own subfolder. Depending on the type of item, you need to provide a configuration file (`itemName.json`), an item icon (`itemNameIcon.png`), a texture (`itemName.png`), or some combination of these. As things stand, the texture is a power-of-two (for instance, 64x16) colored sprite with transparency, whereas the item icon is a scaled down (32x32) black-and-white version of the texture. 
+Every item type lives under the `/moduleName/assets/items` directory, in it's own subfolder. Depending on the type of item type, you need to provide a configuration file (`itemName.json`), an item icon (`itemNameIcon.png`), a texture (`itemName.png`), or some combination of these. As things stand, the texture is a power-of-two (for instance, 64x16) colored sprite with transparency, whereas the item icon is a scaled down (32x32) black-and-white version of the texture. 
 
 **Note:** The naming convention for the items and their respective icons is important. For example, if your gun is called the "Gun Gun", you might name your it's subdirectory `gunGun`. This means the config must be `gunGun.json`, the icon texture must be `gunGun.png`, and the icon must be `gunGunIcon.png`.
+
+A typical items folder hierarchy might look like this (taken from the [formic](https://github.com/DestinationSol/formic) module):
+
+```
+items
+├── clips
+│   └── uraniumClip
+│       ├── uraniumClipIcon.png
+│       └── uraniumClip.json
+└── guns
+    ├── gryazevShipunov
+    │   ├── gryazevShipunovIcon.png
+    │   ├── gryazevShipunov.json
+    │   └── gryazevShipunov.png
+    └── superShotgun
+        ├── superShotgunIcon.png
+        ├── superShotgun.json
+        └── superShotgun.png
+
+```
 
 ***
 
