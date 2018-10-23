@@ -110,6 +110,9 @@ Here is the function of each attribute:
 * shootSounds: An array to iterate over when firing the gun. Each string is a module path to an audio asset to be played
 * reloadSounds: Same as `shootSounds` but for when the gun reloads
 
+#### Clip and Projectile config & creation
+
+Clips and Projectiles have their own dedicated page, [here](https://github.com/MovingBlocks/DestinationSol/wiki/Projectiles-&-Clips).
 
 ### Configs
 TODO
