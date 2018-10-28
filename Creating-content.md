@@ -5,16 +5,21 @@ Since v2.0.0, Destination Sol has started using [Gestalt](https://github.com/Mov
 This tutorial aims to cover the basics of how Modules in Gestalt work, and how you can quickly get started with creating new content for Destination Sol. Note that this tutorial is not aimed to be a comprehensive guide about Modules in general, since the Gestalt wiki covers that pretty well.
 
 ## Modules
-Modules in Destination Sol are situated under the `/modules/` folder. To add your own module, simply create a new folder containing a `Module.info` file in that directory. The `module.info` file contains basic information about the Module, like the `id` (a unique string that will be used to namespace all the assets of that module), `version` (like "2.0.0"), `displayName` (a user-friendly version of the id) and the `description` (a user-friendly short description of the contents of the module).
+Modules in Destination Sol are situated under the `/modules/` folder. To add your own module, simply create a new folder containing a `module.json` file in that directory. The `module.json` file contains basic information about the Module, like the `id` (a unique string that will be used to namespace all the assets of that module), `version` (like "2.0.0"), `displayName` (a user-friendly version of the id), the `description` (a user-friendly short description of the contents of the module), and the required `dependencies` (any other modules that you are using/referencing items, ships etc. from - there is no need to add your own module as a dependency).
 
 For the purpose of this tutorial, we'll use the `federal` module as reference.
-This is what the `module.info` file for `federal` looks like:
+This is what the `module.json` file for `federal` looks like:
 ```
 {
-    "id" : "federal",
+    "id" : "formic",
     "version" : "0.0.1",
-    "displayName" : "Federal Faction",
-    "description" : "Ships and other content to enable the federal faction in-game."
+    "displayName" : "Formic Faction",
+    "description" : "Ships and other content to enable the formic faction in-game.",
+    "dependencies" :  [
+        {
+            "id" : "core"
+        }
+    ]
 }
 
 ```
@@ -114,5 +119,110 @@ Here is the function of each attribute:
 
 Clips and Projectiles have their own dedicated page, [here](https://github.com/MovingBlocks/DestinationSol/wiki/Projectiles-&-Clips).
 
-### Configs
-TODO
+### Module Configs
+Modules require 3 different types of configs - `playerSpawnConfig.json`, `startingStation.json`, `systemsConfig.json`, all of which should be created in the `/moduleName/assets/configs/` directory of your module. Below is an explanation of the structure and function of each.
+
+#### playerSpawnConfig
+This config is what determines the ships that a player can choose to spawn in as when they start a new game. This config is necessary and will also allow you to test your ships in-game. The following is an example from the `draconic` module.
+```
+{
+  "Draconic Medium": {
+    "hull": "draconic:draconicMedium",
+    "items": "6*rep core:mediumArmor-1 core:bigShield-1 draconic:scorcher-1",
+    "money": 300
+  },
+  "Draconic Large": {
+    "hull": "draconic:draconicLarge",
+    "items": "20*rep core:advancedArmor-1 core:advancedShield-1 draconic:scorcher-1 draconic:scorcher-2",
+    "money": 500
+  },
+  "Draconic Capital": {
+    "hull": "draconic:draconicCapital",
+    "items": "50*rep core:advancedArmor-1 core:advancedShield-1 draconic:scorcher-1 draconic:scorcher-2",
+    "money": 1000
+  },
+  "Draconic Tiny": {
+    "hull": "draconic:draconicTiny",
+    "items": "3*rep core:lightArmor-1 core:smallShield-1 draconic:scorcher-1",
+    "money": 150
+  }
+}
+```
+Below are the functions of each attribute:
+* **_"Draconic ---"_**: The name that the ship that will be displayed under when the player is choosing their ship at the beginning of the game
+* **_hull_**: The ship that is being referred to (in the form of `moduleName:shipName`, where `shipName` should match the name of the ship's `.json` file)
+* **_items_**: The items that the ship starts off with (including armor, shields, weapons, and clips). In the case of guns, the `-1` and `-2` refers to the ship's `gunSlots`
+* **_money_**: The amount of money the ship starts off with
+
+#### startingStationConfig
+This config specifies the station that the ships will spawn and start the game in. It is encouraged that you also create a unique station for your module (if you do, the station will go under the `/assets/ships/` folder and the `hull` of this config would reference the station under your module. It will follow the same format as a normal ship save for a few minor tweaks - refer to the `station` ship under the core module for a template). The following is an example of what it would look like otherwise:
+```
+{
+    "hull": "core:station",
+    "items": "core:gun core:gun",
+
+    "guard": 
+    {
+        "hull": "core:imperialBig",
+        "items": "core:fixedGun core:fixedShotGun core:mediumArmor+core:heavyArmor core:shield+core:bigShield",
+        "density": 3
+    }
+}
+```
+There will be multiple guard ships that spawn around a station, which is what `guard` refers to. You may want to change the guard ship to one from your own module, especially if you have created your own station, for cohesion. 
+
+#### systemsConfig
+This config is essential in specifying the allies and enemies of your faction. It also allows you to make the ships/items in your module purchasable in-game. These can be done for both standard and hard mode, however as of now, it is most important to add allies and buying capabilities for standard mode. A good example is shown below.
+```
+{
+  "standard": {
+    "constantAllies": [
+      {
+        "hull": "tribe:serenity",
+        "items": "core:shotGun 0.86|core:bigShield",
+        "money": 120,
+        "density": 2
+      },
+
+      {
+        "hull": "tribe:serenityMedium",
+        "items": "core:fixedGun 0.5|core:mediumArmor 0.75|core:smallShield+core:shield",
+        "density": 2
+      },
+
+      {
+        "hull": "tribe:serenityLarge",
+        "items": "core:fixedGun 0.5|core:lightArmor 0.75|core:smallShield+core:shield",
+        "density": 2
+      },
+
+      {
+        "hull": "tribe:serenityCapital",
+        "items": "core:fixedGun 0.5|core:lightArmor 1|core:smallShield+core:shield",
+        "density": 2
+      },
+
+      {
+      "trading": {
+        "items": "rep core:sloMoCharge core:fixedGun core:bulletClip core:mediumArmor core:shield core:fixedShotGun core:shellClip core:bigShield",
+        "ships": "tribe:serenitylMedium tribe:serenityBig",
+        "mercenaries": [
+          {
+            "hull": "tribe:serenitylMedium",
+            "items": "3*rep core:smallShield",
+            "money": 200
+          }
+        ]
+      }
+     }
+    ]
+  }
+}
+```
+* `constantAllies`: Refers to the allies of you faction. Essentially, you can add all of the ships of your module.
+* `trading`: This is what makes the items and ships of your module purchasable in-game
+   * `items`: Include all the items important for your module such as guns, clips, charges etc.
+   * `ships`: Include all the ships of your module
+   * `mercenaries`: Mercenaries are ships that players can hire. You may add at least 1 mercenary.
+
+For more examples on creating content and configs, check out the files of the existing modules at https://github.com/DestinationSol. The content in the core module is also a good source for further reference. 
