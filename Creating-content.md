@@ -11,17 +11,16 @@ For the purpose of this tutorial, we'll use the `federal` module as reference.
 This is what the `module.json` file for `federal` looks like:
 ```
 {
-    "id" : "formic",
+    "id" : "federal",
     "version" : "0.0.1",
-    "displayName" : "Formic Faction",
-    "description" : "Ships and other content to enable the formic faction in-game.",
+    "displayName" : "Federal Faction",
+    "description" : "Ships and other content to enable the federal faction in-game.",
     "dependencies" :  [
         {
             "id" : "core"
         }
     ]
 }
-
 ```
 
 Right now, modules in Destination Sol only support asset files, and not code files. All these assets are placed under the `assets` subfolder, that is situated in the root directory of your module along with the info file. The `assets` folder contains other sub-folders, that contain specific types of assets.
