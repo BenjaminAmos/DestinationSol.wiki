@@ -2,10 +2,10 @@
 Since v2.0.0, Destination Sol has started using [Gestalt](https://github.com/MovingBlocks/gestalt) to manage modules, as well as loading of assets. Currently, this includes two components of Gestalt:
 - Gestalt Asset, which is responsible for load assets
 - Gestalt Module, which is used to partition the content into "Modules". This allows content creators to easily add content to the game, without messing around with the engine itself.
-This tutorial aims to cover the basics of how Modules in Gestalt work, and how you can quickly get started with creating new content for Destination Sol. Note that this tutorial is not aimed to be a comprehensive guide about Modules in general, since the Gestalt wiki covers that pretty well.
+This tutorial aims to cover how you can quickly get started with creating new content for Destination Sol.
 
 ## Modules
-For initializing and empty modules, see our page on [Creating Your Own Module](https://github.com/MovingBlocks/DestinationSol/wiki/Creating-Your-Own-Module)
+For initializing an empty module, see our page on [Initializing a Module](https://github.com/MovingBlocks/DestinationSol/wiki/Initializing-a-Module)
 
 ## Adding Content
 This section covers the type of content that can be added to the game, and what files are required for each type of content.
