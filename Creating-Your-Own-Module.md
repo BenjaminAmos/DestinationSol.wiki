@@ -1,7 +1,7 @@
 # Modules
 Modules are the basis of content in the game. Modules can be created by anyone and don't have to be checked by anyone to run in your local game. The official modules are kept in [here](https://github.com/DestinationSol). Each module contains a faction, which is a group of assets (ships, items, guns), that are related in the game. Usually a module defines a few ships, guns, projectiles, etc, that are aesthetically or thematically cohesive.
 
-Locally, modules in Destination Sol are situated under the `/modules/` directory. To add your own module, simply navigate to the root of your Destination Sol workspace, open a command line there. Run `./groovyw module create <module>`, where `<module>` is the namespace of your new module. 
+Locally, modules in Destination Sol are situated under the `/modules/` directory. To add your own module, simply navigate to the root of your Destination Sol workspace, open a command line there. Run `./groovyw module create <module>`, where `<module>` is the namespace of your new module. **Note:** You might need to change the remote of your new module, because the default remote, `origin`, points to https://github.com/DestinationSol/<module>
 
 ## Module JSON
 The `module.json` in the root of your module file contains basic information about the module, like the following required fields:
