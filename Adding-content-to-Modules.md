@@ -1,14 +1,29 @@
-## Introduction
-Since v2.0.0, Destination Sol has started using [Gestalt](https://github.com/MovingBlocks/gestalt) to manage modules, as well as loading of assets. Currently, this includes two components of Gestalt:
-- Gestalt Asset, which is responsible for load assets
-- Gestalt Module, which is used to partition the content into "Modules". This allows content creators to easily add content to the game, without messing around with the engine itself.
-This tutorial aims to cover how you can quickly get started with creating new content for Destination Sol.
-
-## Modules
-For initializing an empty module, see our page on [Initializing a Module](https://github.com/MovingBlocks/DestinationSol/wiki/Initializing-a-Module)
+(This page assumes you already have an empty module set up from the [Initializing a Module](https://github.com/MovingBlocks/DestinationSol/wiki/Initializing-a-Module) tutorial.)
 
 ## Adding Content
-This section covers the type of content that can be added to the game, and what files are required for each type of content.
+
+Right now, modules in Destination Sol only support asset files, not code files. All these assets are placed under the `assets` directory, which is situated in the root directory of your module along with the `module.json`. The `assets` folder contains other sub-folders, that contain specific types of assets.
+Here is what the folder structure for [`draconic`](https://github.com/DestinationSol/draconic) looks like:
+```
+draconic
+└── assets
+    ├── configs
+    ├── items
+    │   ├── clips
+    │   │   └── fireballClip
+    │   └── guns
+    │       └── scorcher
+    ├── ships
+    │   ├── draconicCapital
+    │   ├── draconicLarge
+    │   ├── draconicMedium
+    │   ├── draconicStation
+    │   └── draconicTiny
+    └── textures
+        └── projectiles
+```
+
+Let us now look at the types of content that can be added to the game, and what files are required for each type of content.
 
 ### Ships
 Ships have their own creation guide, [here](https://github.com/MovingBlocks/DestinationSol/wiki/Creating-a-Ship).
