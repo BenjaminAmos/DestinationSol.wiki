@@ -5,39 +5,9 @@ Since v2.0.0, Destination Sol has started using [Gestalt](https://github.com/Mov
 This tutorial aims to cover the basics of how Modules in Gestalt work, and how you can quickly get started with creating new content for Destination Sol. Note that this tutorial is not aimed to be a comprehensive guide about Modules in general, since the Gestalt wiki covers that pretty well.
 
 ## Modules
-Modules in Destination Sol are situated under the `/modules/` folder. To add your own module, simply create a new folder containing a `module.json` file in that directory. The `module.json` file contains basic information about the Module, like the `id` (a unique string that will be used to namespace all the assets of that module), `version` (like "2.0.0"), `displayName` (a user-friendly version of the id), the `description` (a user-friendly short description of the contents of the module), and the required `dependencies` (any other modules that you are using/referencing items, ships etc. from - there is no need to add your own module as a dependency).
+For initializing and empty modules, see our page on [Creating Your Own Module](https://github.com/MovingBlocks/DestinationSol/wiki/Creating-Your-Own-Module)
 
-For the purpose of this tutorial, we'll use the `federal` module as reference.
-This is what the `module.json` file for `federal` looks like:
-```
-{
-    "id" : "federal",
-    "version" : "0.0.1",
-    "displayName" : "Federal Faction",
-    "description" : "Ships and other content to enable the federal faction in-game.",
-    "dependencies" :  [
-        {
-            "id" : "core"
-        }
-    ]
-}
-```
-
-Right now, modules in Destination Sol only support asset files, and not code files. All these assets are placed under the `assets` subfolder, that is situated in the root directory of your module along with the info file. The `assets` folder contains other sub-folders, that contain specific types of assets.
-Here is what the folder structure for `federal` looks like:
-```
---- Federal
-  |
-  --- module.info
-  --- assets
-    |
-    --- configs
-    --- items
-    --- ships
-```
-Once you created your module, you can enable it in-game by going to the ModuleManager class, and adding it to the list `requiredModules`.
-
-## Type of content that can be added
+## Adding Content
 This section covers the type of content that can be added to the game, and what files are required for each type of content.
 
 ### Ships
