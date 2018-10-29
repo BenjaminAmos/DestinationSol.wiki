@@ -1,5 +1,5 @@
 # Modules
-Modules are the basis of content in the game. Modules can be created by anyone and don't have to be checked by anyone to run in your local game. The official modules are kept in [here](https://github.com/DestinationSol). Each module contains a faction, which is a group of assets (ships, items, guns), that are related in the game. Usually a module defines a few ships, guns, projectiles, etc, that are aesthetically or thematically cohesive.
+All the content in Destination Sol is provided in the form of "Modules". This allows content creators to easily add content to the game, without messing around with the engine itself. Modules can be created by anyone and don't have to be checked by anyone to run in your local game. The official modules are kept in [here](https://github.com/DestinationSol). Each module contains a faction, which is a group of assets (ships, items, guns), that are related in the game. Usually a module defines a few ships, guns, projectiles, etc, that are aesthetically or thematically cohesive.
 
 Locally, modules in Destination Sol are situated under the `/modules/` directory. To add your own module, simply navigate to the root of your Destination Sol workspace, open a command line there. Run `./groovyw module create <module>`, where `<module>` is the namespace of your new module. **Note:** You might need to change the remote of your new module, because the default remote, `origin`, points to `https://github.com/DestinationSol/<module>`
 
@@ -14,7 +14,6 @@ The `module.json` in the root of your module file contains basic information abo
 For this tutorial, we'll use the [`mechanical`](https://github.com/DestinationSol/mechanical) module as reference.
 This is what the `module.json` file for `mechanical` looks like:
 ```
-
 {
     "id" : "mechanical",
     "version" : "0.0.1",
@@ -34,23 +33,4 @@ This is what the `module.json` file for `mechanical` looks like:
 }
 ```
 
-Right now, modules in Destination Sol only support asset files, not code files. All these assets are placed under the `assets` directory, which is situated in the root directory of your module along with the `module.json`. The `assets` folder contains other sub-folders, that contain specific types of assets.
-Here is what the folder structure for [`draconic`](https://github.com/DestinationSol/draconic) looks like:
-```
-draconic
-└── assets
-    ├── configs
-    ├── items
-    │   ├── clips
-    │   │   └── fireballClip
-    │   └── guns
-    │       └── scorcher
-    ├── ships
-    │   ├── draconicCapital
-    │   ├── draconicLarge
-    │   ├── draconicMedium
-    │   ├── draconicStation
-    │   └── draconicTiny
-    └── textures
-        └── projectiles
-```
+To actually add content to the module you just created, head over to the [Adding content to Modules](https://github.com/MovingBlocks/DestinationSol/wiki/Adding-content-to-Modules) page.
