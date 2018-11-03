@@ -138,7 +138,7 @@ Below are the functions of each attribute:
 * **_items_**: The items that the ship starts off with (including armor, shields, weapons, and clips). In the case of guns, the `-1` and `-2` refers to the ship's `gunSlots`
 * **_money_**: The amount of money the ship starts off with
 
-#### startingStationConfig
+#### startingStation
 This config specifies the station that the ships will spawn and start the game in. It is encouraged that you also create a unique station for your module (if you do, the station will go under the `/assets/ships/` folder and the `hull` of this config would reference the station under your module. It will follow the same format as a normal ship save for a few minor tweaks - refer to the `station` ship under the core module for a template). The following is an example of what it would look like otherwise:
 ```
 {
