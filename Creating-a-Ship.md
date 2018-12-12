@@ -10,7 +10,7 @@ The configuration is a JSON file, consisting of the following attributes:
 - price: An integer representing how expensive ship is in-game.
 - ability: A JSON object of the form described in [this wiki page](https://github.com/MovingBlocks/DestinationSol/wiki/Abilities).
 - displayName: A string representing the user-friendly name of the ship.
-- engine: A fully qualified (for instance, `core:implerialEngine`) engine name.
+- engine: A fully qualified (for instance, `core:imperialEngine`) engine name.
 - particleEmitters: see [here](https://github.com/MovingBlocks/DestinationSol/wiki/Particle-Emitters)
 - gunSlots: Normalized coordinates of the guns. You can get the normalized positions by dividing the x coordinate of the pixel you choose by the width of the texture and the y coordinate by the height. There can be up to two gun slots in a ship.
 - rigidBody: The collision hull of the ship. Can be exported via the [Physics Body Editor](https://storage.googleapis.com/google-code-archive-downloads/v2/code.google.com/box2d-editor/physics-body-editor-2.9.2.zip).
