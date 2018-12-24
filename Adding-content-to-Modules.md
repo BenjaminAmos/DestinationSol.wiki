@@ -2,6 +2,8 @@
 
 ## Adding Content
 
+_Update very late 2018: Code is now supported in modules! See [[Using code in modules]]_
+
 Right now, modules in Destination Sol only support asset files, not code files. All these assets are placed under the `assets` directory, which is situated in the root directory of your module along with the `module.json`. The `assets` folder contains other sub-folders, that contain specific types of assets.
 Here is what the folder structure for [`draconic`](https://github.com/DestinationSol/draconic) looks like:
 ```
@@ -210,3 +212,5 @@ This config is essential in specifying the allies and enemies of your faction. I
    * `mercenaries`: Mercenaries are ships that players can hire. You may add at least 1 mercenary.
 
 For more examples on creating content and configs, check out the files of the existing modules at https://github.com/DestinationSol. The content in the core module is also a good source for further reference. 
+
+To learn more about using code in modules see [[Using code in modules]]
