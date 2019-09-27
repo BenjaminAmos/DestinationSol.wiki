@@ -56,7 +56,7 @@ Open the resulting `DestinationSol.ipr` as an existing project in IntelliJ
 
 ## Warning
 
-  After openning `DestinationSol.ipr`, IntelliJ will show: **Unlinked Gradle project?** **Don't** click on **Import Gradle project**
+  After openning `DestinationSol.ipr`, IntelliJ will show: **Unlinked Gradle project?** **Don't** click on **Import Gradle project**. If you accidentally clicked on it, or otherwise customizations/running the game does not work, you should try closing the project in IntelliJ, running `gradlew cleanIdea idea', and then re-opening the project in.
 
 
 The opened project should leave you with a series of run configurations to execute the game (and server) in various formats. It'll hook up our license header as a template, configure code analytics, and so on.
