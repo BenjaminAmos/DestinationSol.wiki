@@ -1,0 +1,28 @@
+You can open the console by pressing ~ on your keyboard.
+
+# ChangeShip
+This command changes the player's ship.
+Arguments:
+* `ShipID` - id of the ship you want to change to. in format `module:ship`
+
+Usage: `changeship [ShipID]` example: `changeship core:imperialTiny`
+
+# Die
+This command instantly destroyes player's ship. It takes no arguments.
+
+Usage: `die`
+
+# Position
+This command outputs the position of the hero.
+Arguments:
+* Format (optional) - specifies format of the outputed text. Possible values are:
+  * `terse` - minimal format
+  * `verbose` - intuitive, user-readable format
+  * `bold` - a format designed for maximum visibility
+
+Usage: `position [format]` example: `position terse`
+
+# Respawn
+This command respawns player's ship. It takes no arguments.
+
+Usage: `respawn`
