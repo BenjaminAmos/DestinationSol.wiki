@@ -23,6 +23,6 @@ Arguments:
 Usage: `position [format]` example: `position terse`
 
 # Respawn
-This command respawns player's ship. It takes no arguments.
+This command respawns player's ship. Player has to be already dead for it to do anything. It takes no arguments.
 
 Usage: `respawn`
