@@ -5,7 +5,7 @@ This command changes the player's ship.
 Arguments:
 * `ShipID` - id of the ship you want to change to. in format `module:ship`
 
-Usage: `changeship [ShipID]` example: `changeship core:imperialTiny`
+Usage: `changeship [ShipID]` example: `changeShip core:imperialTiny`
 
 # Die
 This command instantly destroyes player's ship. It takes no arguments.
