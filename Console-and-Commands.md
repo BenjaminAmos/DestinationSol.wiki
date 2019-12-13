@@ -19,6 +19,7 @@ Arguments:
   * `terse` - minimal format
   * `verbose` - intuitive, user-readable format
   * `bold` - a format designed for maximum visibility
+  * `internal` - it is the default and is used by the engine itself
 
 Usage: `position [format]` example: `position terse`
 
