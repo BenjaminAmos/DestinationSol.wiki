@@ -27,3 +27,8 @@ Usage: `position [format]` example: `position terse`
 This command respawns player's ship. Player has to be already dead for it to do anything. It takes no arguments.
 
 Usage: `respawn`
+
+# GodMode
+This command makes player's ship invincible or not invincible if it is already.
+
+Usage: `godMode`
