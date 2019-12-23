@@ -1,4 +1,4 @@
-You can open the console by pressing ~ on your keyboard.
+You can open the console by pressing `~` or `F1` on your keyboard.
 
 # ChangeShip
 This command changes the player's ship.
