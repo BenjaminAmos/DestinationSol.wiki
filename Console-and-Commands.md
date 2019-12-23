@@ -32,3 +32,8 @@ Usage: `respawn`
 This command makes player's ship invincible or not invincible if it is already.
 
 Usage: `godMode`
+
+# Help
+This command prints a list of all commands or detailed information on a specific one.
+
+Usage: `help [command]`
