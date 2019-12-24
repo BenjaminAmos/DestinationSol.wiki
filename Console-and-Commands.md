@@ -37,3 +37,8 @@ Usage: `godMode`
 This command prints a list of all commands or detailed information on a specific one.
 
 Usage: `help [command]`
+
+# SetHealth
+This command sets hero health to a value in an argument. It has to be between 0 and maximum health.
+
+Usage: `setHealth [value]`
