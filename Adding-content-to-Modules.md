@@ -1,10 +1,8 @@
-(This page assumes you already have an empty module set up from the [Initializing a Module](https://github.com/MovingBlocks/DestinationSol/wiki/Initializing-a-Module) tutorial.)
+(This page assumes you already have an empty module set up from the [Initialising a Module](https://github.com/MovingBlocks/DestinationSol/wiki/Initializing-a-Module) tutorial.)
 
 ## Adding Content
 
-_Update very late 2018: Code is now supported in modules! See [[Using code in modules]]_
-
-Right now, modules in Destination Sol only support asset files, not code files. All these assets are placed under the `assets` directory, which is situated in the root directory of your module along with the `module.json`. The `assets` folder contains other sub-folders, that contain specific types of assets.
+Modules in Destination Sol consist primarily of assets. All these assets are placed under the `assets` directory, which is situated in the root directory of your module along with the `module.json`. The `assets` folder contains other sub-folders, that contain specific types of assets.
 Here is what the folder structure for [`draconic`](https://github.com/DestinationSol/draconic) looks like:
 ```
 draconic
@@ -31,7 +29,7 @@ Let us now look at the types of content that can be added to the game, and what 
 Ships have their own creation guide, [here](https://github.com/MovingBlocks/DestinationSol/wiki/Creating-a-Ship).
 
 ### Items
-Every item type lives under the `/moduleName/assets/items` directory, in it's own subfolder. Depending on the type of item type, you need to provide a configuration file (`itemName.json`), an item icon (`itemNameIcon.png`), a texture (`itemName.png`), or some combination of these. As things stand, the texture is a power-of-two (for instance, 64x16) colored sprite with transparency, whereas the item icon is a scaled down (32x32) black-and-white version of the texture. 
+Every item type lives under the `assets/items` directory, in it's own subfolder. Depending on the type of item type, you need to provide a configuration file (`itemName.json`), an item icon (`itemNameIcon.png`), a texture (`itemName.png`), or some combination of these. As things stand, the texture is a power-of-two (for instance, 64x16) coloured sprite with transparency, whereas the item icon is a scaled down (32x32) black-and-white version of the texture. 
 
 **Note:** The naming convention for the items and their respective icons is important. For example, if your gun is called the "Gun Gun", you might name your it's subdirectory `gunGun`. This means the config must be `gunGun.json`, the icon texture must be `gunGun.png`, and the icon must be `gunGunIcon.png`.
 
@@ -87,28 +85,28 @@ As configuration files go, gun files are pretty straight forward. The following 
 
 Here is the function of each attribute:
 
-* fixed: A boolean the controls whether the gun can rotate or not. "true" indicates the gun cannot rotate
-* maxAngleVar: A float that controls the maximum angle variation for a shot from the center of the gun. The higher the number, the wilder the gun shoots.
-* angleVarDamp: A float that puts a "damper" on the angle variation. The higher the number, the longer it takes for the shots to spread out
-* angleVarPerShot: A float that controls how much the angle of the bullet can vary from shot to shot. A high number indicates more spread
-* timeBetweenShots: A float controlling how fast your gun fires, lower = faster.
-* reloadTime: The amount of time in seconds that it takes for the gun to reload
-* price: The amount the gun costs to buy at a station
-* clipName: The module path of the clip the gun uses to fire. Notice the `formic:` prefix. You must denote the module.
-* gunLength: A multiplier used to control the gun length. <1 means you're scaling the gun down, >1 means you're scaling it up
-* displayName: The name to be displayed in inventories and trading stations
-* lightOnShot: Whether the gun should show a light at the muzzle when it fires
-* shootSounds: An array to iterate over when firing the gun. Each string is a module path to an audio asset to be played
-* reloadSounds: Same as `shootSounds` but for when the gun reloads
+* `fixed`: A boolean the controls whether the gun can rotate or not. "true" indicates the gun cannot rotate
+* `maxAngleVar`: A float that controls the maximum angle variation for a shot from the centre of the gun. The higher the number, the wilder the gun shoots.
+* `angleVarDamp`: A float that puts a "damper" on the angle variation. The higher the number, the longer it takes for the shots to spread out
+* `angleVarPerShot`: A float that controls how much the angle of the bullet can vary from shot to shot. A high number indicates more spread
+* `timeBetweenShots`: A float controlling how fast your gun fires, lower = faster.
+* `reloadTime`: The amount of time in seconds that it takes for the gun to reload
+* `price`: The amount the gun costs to buy at a station
+* `clipName`: The module path of the clip the gun uses to fire. Notice the `formic:` prefix. You must denote the module.
+* `gunLength`: A multiplier used to control the gun length. <1 means you're scaling the gun down, >1 means you're scaling it up
+* `displayName`: The name to be displayed in inventories and trading stations
+* `lightOnShot`: Whether the gun should show a light at the muzzle when it fires
+* `shootSounds`: An array to iterate over when firing the gun. Each string is a module path to an audio asset to be played
+* `reloadSounds`: Same as `shootSounds` but for when the gun reloads
 
 #### Clip and Projectile config & creation
 
 Clips and Projectiles have their own dedicated page, [here](https://github.com/MovingBlocks/DestinationSol/wiki/Projectiles-&-Clips).
 
 ### Module Configs
-Modules require 3 different types of configs - `playerSpawnConfig.json`, `startingStation.json`, `systemsConfig.json`, all of which should be created in the `/moduleName/assets/configs/` directory of your module. Below is an explanation of the structure and function of each.
+Modules require 3 different types of configs - `playerSpawnConfig.json`, `startingStation.json`, `systemsConfig.json`, all of which should be created in the `assets/configs/` directory of your module. Below is an explanation of the structure and function of each.
 
-#### playerSpawnConfig
+#### `playerSpawnConfig`
 This config is what determines the ships that a player can choose to spawn in as when they start a new game. This config is necessary and will also allow you to test your ships in-game. The following is an example from the `draconic` module.
 ```
 {
@@ -140,8 +138,8 @@ Below are the functions of each attribute:
 * **_items_**: The items that the ship starts off with (including armor, shields, weapons, and clips). In the case of guns, the `-1` and `-2` refers to the ship's `gunSlots`
 * **_money_**: The amount of money the ship starts off with
 
-#### startingStation
-This config specifies the station that the ships will spawn and start the game in. It is encouraged that you also create a unique station for your module (if you do, the station will go under the `/assets/ships/` folder and the `hull` of this config would reference the station under your module. It will follow the same format as a normal ship save for a few minor tweaks - refer to the `station` ship under the core module for a template). The following is an example of what it would look like otherwise:
+#### `startingStation`
+This config specifies the station that the ships will spawn and start the game in. It is encouraged that you also create a unique station for your module (if you do, the station will go under the `assets/ships/` folder and the `hull` of this config would reference the station under your module. It will follow the same format as a normal ship save for a few minor tweaks - refer to the `station` ship under the core module for a template). The following is an example of what it would look like otherwise:
 ```
 {
     "hull": "core:station",
@@ -157,7 +155,7 @@ This config specifies the station that the ships will spawn and start the game i
 ```
 There will be multiple guard ships that spawn around a station, which is what `guard` refers to. You may want to change the guard ship to one from your own module, especially if you have created your own station, for cohesion. 
 
-#### systemsConfig
+#### `systemsConfig`
 This config is essential in specifying the allies and enemies of your faction. It also allows you to make the ships/items in your module purchasable in-game. These can be done for both standard and hard mode, however as of now, it is most important to add allies and buying capabilities for standard mode. A good example is shown below.
 ```
 {
@@ -213,4 +211,4 @@ This config is essential in specifying the allies and enemies of your faction. I
 
 For more examples on creating content and configs, check out the files of the existing modules at https://github.com/DestinationSol. The content in the core module is also a good source for further reference. 
 
-To learn more about using code in modules see [[Using code in modules]]
+To learn more about using code in modules see [Using code in modules](Using-code-in-modules).

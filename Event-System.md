@@ -39,7 +39,7 @@ public class EditTextInformationSystem {
 ```
 
 ## Send Event
-Send an event to entities with `myComonent` by using `entitySystemManager.sendEvent(myEvent, new myComponent());`
+Send an event to entities with `MyComponent` by using `entitySystemManager.sendEvent(myEvent, new MyComponent());`
 
 The following example command creates a new `EditTextInformationEvent` from above and sends it to all entities with the `TextInformation` component. It will then be handled by the event receiver.
 ```java

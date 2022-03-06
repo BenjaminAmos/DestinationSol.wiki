@@ -9,7 +9,7 @@ A projectile is a bullet that a gun fires. To add new projectiles to a module yo
 The **properties** of projectile must be defined in _/configs/projectilesConfig.json_ . These include:
 * Damage - _dmg_
 * Damage Type - _dmgType_
-* Speed of the projectile - _spdLen_
+* Speed of the projectile - _speed_
 * Texture - _tex_
 * Size of the texture (scale) - _texSz_
 * The collision effect settings (the glowing animation for gun fire) _collisionEffect_
@@ -28,7 +28,7 @@ An **example** of the config from the caution module:
     "rbc": {
         "dmg": 3,
         "dmgType": "energy",
-        "spdLen": 6,
+        "speed": 6,
         "tex": "caution:rbc",
         "texSz": 0.15,
         "collisionEffect": {

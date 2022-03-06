@@ -1,12 +1,13 @@
 Abilities are special actions that a ship in Destination Sol can perform. There are several types of abilities. This guide will show you the different kinds of abilities that can be added to your ship via the JSON file associated with it.
 
 # Slow Motion
-This ability slows down time. It has three attributes
-- type: "sloMo" -- This tells the game that this ability is Slow Motion
-- factor: This can be any number below one. It is a multiplier for the speed of time in the game. So, a factor of 0.5 slows time down to half it's previous speed
-- rechargeTime: The amount of time (seconds) that it takes to recharge this ability
+This ability slows down time.
 
-The JSON attribute for this ability looks like this:
+Attributes:
+- `factor`: This can be any number below one. It is a multiplier for the speed of time in the game. So, a factor of 0.5 slows time down to half it's previous speed
+- `rechargeTime`: The amount of time, in seconds, that it takes to recharge this ability
+
+Example JSON:
 ```JSON
 "ability": {
     "type": "sloMo",
@@ -16,12 +17,13 @@ The JSON attribute for this ability looks like this:
 ```
 
 # Teleportation
-This ability teleports the user. It also has three attributes.
-- type: "teleport" -- This tells the game that this ability is Teleportation
-- angle: This can be any number from 180 to -180. It indicates at which angle your ship should teleport away
-- rechargeTime: The amount of time (seconds) that it takes to recharge this ability
+This ability teleports the user.
 
-The JSON attribute for this ability looks like this:
+Attributes:
+- `angle`: This can be any number from 180 to -180. It indicates at which angle your ship should teleport away
+- `rechargeTime`: The amount of time, in seconds, that it takes to recharge this ability
+
+Example JSON:
 ```JSON
 "ability": {
     "angle": 120,
@@ -31,17 +33,49 @@ The JSON attribute for this ability looks like this:
 ```
 
 # Knock Back
-This ability sends out a concussive wave from the player that knocks back all objects within range. This one has 3 attributes as well
+This ability sends out a concussive wave from the player that knocks back all objects within range.
 
-- type: "knockback" -- This tells the game that this ability is Knock Back
-- force: The amount of power to give the concussive wave
-- rechargeTime: The amount of time (seconds) that it takes to recharge this ability
+Attributes:
+- `force`: The amount of power to give the concussive wave
+- `rechargeTime`: The amount of time, in seconds, that it takes to recharge this ability
 
-The JSON attribute for this ability looks like this:
+Example JSON:
 ```JSON
 "ability": {
     "type": "knockBack",
     "force": 150,
     "rechargeTime": 10
+}
+```
+
+# Em Wave
+This ability disables the controls of enemy ship surrounding the triggering ship. The code is present for this ability, yet it appears unused.
+
+Attributes:
+- `duration`: How long the ability's effect lasts for
+- `rechargeTime`: The amount of time, in seconds, that it takes to recharge this ability
+
+Example JSON:
+```json
+"ability": {
+    "type": "emWave",
+    "duration": 5,
+    "rechargeTime": 7
+}
+```
+
+# Un-shield
+This ability deals damage to the shields of enemy ships surrounding triggering ship.
+
+Attributes:
+- `amount`: the amount of damage to deal to enemy shields, affected by distance
+- `rechargeTime`: The amount of time, in seconds, that it takes to recharge this ability
+
+Example JSON:
+```json
+"ability": {
+    "type": "unShield",
+    "amount": 5,
+    "rechargeTime": 7
 }
 ```
