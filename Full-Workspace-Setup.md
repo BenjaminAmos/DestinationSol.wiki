@@ -35,7 +35,7 @@ Run game from source
 
 As long as you have the code and Java 8 you can run the game from source simply with `gradlew run`
 
-Any problem encountered at this point is usually from Java not being configured right, such as having an older version as your default Java.
+Any problem encountered at this point is usually from Java not being configured right, such as having an older (or too new) version as your default Java.
 
 > ### Asking for help
 > ----
