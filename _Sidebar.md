@@ -1,9 +1,7 @@
 ## General
-----
 * [Home](Home)
 * [Discord](https://discord.gg/Terasology)
 ## Developers
-----
 ### Introduction
 * [Getting Started](Getting-started)
 * [Full Workspace Setup](Full-Workspace-Setup)
@@ -31,10 +29,8 @@
 * [Android Repository](https://github.com/MovingBlocks/DestSolAndroid)
 * [Common things that break Android](Common-things-that-break-Android)
 ## Related Terasology Resources
-----
 * [NUI Tutorial](https://github.com/Terasology/TutorialNui/wiki)
 ## Releases
----
 * [GitHub](https://github.com/MovingBlocks/DestinationSol/releases)
 * [Steam](https://store.steampowered.com/app/342980/Destination_Sol/)
 * [Google Play](https://play.google.com/store/apps/details?id=com.miloshpetrov.sol2.android&hl=en)
