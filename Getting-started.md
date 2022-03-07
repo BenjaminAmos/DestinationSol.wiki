@@ -3,8 +3,8 @@ During your work on adding new content to Destination Sol, you might encounter f
 # JSON
 If you are planning on adding new ships/weapons/factions into Destination Sol, most of the time, you will be dealing with JSON. If you have never worked with JSON/you don't know what JSON is, we *highly* suggest you to look through the [JSON Tutorial](https://github.com/MovingBlocks/DestinationSol/wiki/JSON-tutorial) before continuing to explore this wiki. If you have, however, worked with JSON before, you might consider looking through the following links to freshen your skills a bit if you feel the need.
 
-[JSON syntax](https://www.tutorialspoint.com/json/json_syntax.htm)
-[JSON data types](https://www.tutorialspoint.com/json/json_data_types.htm)
+- [JSON syntax](https://www.tutorialspoint.com/json/json_syntax.htm)
+- [JSON data types](https://www.tutorialspoint.com/json/json_data_types.htm)
 
 # Graphics
 If you are planning on adding new content to DestSol, you will most probably need to add some graphics. Please, when looking for graphics, keep in mind few simple things:
@@ -21,6 +21,7 @@ If you are planning on going this way, for the drawing, please use only software
  * [GIMP](https://www.gimp.org/)
  * [Paint.NET](https://www.getpaint.net/)
  * [Krita](https://krita.org/en/)
+ * [Pixelorama](https://orama-interactive.itch.io/pixelorama)
 
 # Sound and music
 When working on Destination Sol, you might encounter a need to add new sound effects/music. Again, the same as with graphics, check for these few things first:
